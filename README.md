@@ -39,8 +39,9 @@ I'm a second-year **Electronics & Communication Engineering (ECE)** undergrad pa
 | **Jarvis Assistant** | Voice-controlled desktop & smart home automation system | `Python`, `ESP32`, `MicroPython` |
 
 <div align="center">
-  <img src="https://media.giphy.com/media/l0HlNaQ6gWfllcjDO/giphy.gif" width="400" alt="Electronics & Arduino Workbench"/>
+  <img src="https://media.giphy.com/media/xT9IgzoKnwFNmISR8I/giphy.gif" width="400" alt="Hardware Prototyping Animation"/>
 </div>
+
 
 
 
