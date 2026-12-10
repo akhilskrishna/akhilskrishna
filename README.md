@@ -38,9 +38,18 @@ I'm a second-year **Electronics & Communication Engineering (ECE)** undergrad pa
 | **ChemGuard AI** | Industrial safety & chemical hazard monitoring with TinyML & web dashboard | `Arduino UNO Q`, `TinyML`, `MQ-135` |
 | **Jarvis Assistant** | Voice-controlled desktop & smart home automation system | `Python`, `ESP32`, `MicroPython` |
 
-<div align="center">
-  <img src="LINK_HERE" width="450" alt="Arduino Soldering Animation"/>
-</div>
+```text
+      +---------------------------------------------------+
+      |   _____  _____  _____  _    _ _____ _   _  ____   |
+      |  |  _  ||  _  \|  __ \| |  | |_   _| \ | |/ __ \  |
+      |  | |_| || |_| || |  | | |  | | | | |  \| | |  | | |
+      |  |  _  ||  _  /| |  | | |  | | | | | . ` | |  | | |
+      |  | | | || | \ \| |__| | |__| |_| |_| |\  | |__| | |
+      |  |_| |_||_|  \_\_____/ \____/|_____|_| \_|\____/  |
+      |                                                   |
+      |    [====]----->  *  (Soldering & Blinking LEDs)   |
+      +---------------------------------------------------+
+
 
 
 
