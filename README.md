@@ -30,8 +30,13 @@ I'm a second-year **Electronics & Communication Engineering (ECE)** undergrad pa
 
 ---
 
-### 📊 GitHub Stats
+### 🚀 Featured Builds
 
-![dev-akhil's GitHub streak](https://streak-stats.demolab.com?user=akhilskrishna&theme=tokyonight)
+| Project | Description | Tech Stack |
+| :--- | :--- | :--- |
+| **Desktop Buddy** | Smart desk companion with animated UI, Pomodoro timer & health/env sensors | `ESP32`, `ST7735 TFT`, `Embedded C` |
+| **ChemGuard AI** | Industrial safety & chemical hazard monitoring with TinyML & web dashboard | `Arduino UNO Q`, `TinyML`, `MQ-135` |
+| **Jarvis Assistant** | Voice-controlled desktop & smart home automation system | `Python`, `ESP32`, `MicroPython` |
+
 
 
