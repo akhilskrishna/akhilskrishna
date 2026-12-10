@@ -32,5 +32,6 @@ I'm a second-year **Electronics & Communication Engineering (ECE)** undergrad pa
 
 ### 📊 GitHub Stats
 
-![dev-akhil's GitHub stats](https://github-readme-stats.vercel.app/api?username=akhilskrishna&show_icons=true&theme=tokyonight)
+![dev-akhil's GitHub streak](https://streak-stats.demolab.com?user=akhilskrishna&theme=tokyonight)
+
 
