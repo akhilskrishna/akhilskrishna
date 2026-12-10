@@ -1,16 +1,36 @@
-## Hi there 👋
+### Hi there, I'm dev-akhil 👽⚡
 
-<!--
-**akhilskrishna/akhilskrishna** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a second-year **Electronics & Communication Engineering (ECE)** undergrad passionate about **Embedded Systems, PCB Design, IoT, and Rapid Prototyping**. I love turning schematics into working hardware—and yes, I'll blink the LED!
 
-Here are some ideas to get you started:
+- 🔭 **Currently building:** ESP32-based smart companions, TinyML industrial safety systems & custom PCBs
+- 🛠️ **Founder @ 3D Tronix:** Custom 3D printing, CAD modeling & hardware enclosures
+- 🌱 **Exploring:** FPGA development (Verilog), Embedded Linux & Edge AI
+- 🌐 **Portfolio:** [akhilskrishna.netlify.app](https://akhilskrishna.netlify.app)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠️ Tech Stack & Tools
+
+**Languages & HDL:**
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![MicroPython](https://img.shields.io/badge/MicroPython-2B2728?style=for-the-badge&logo=micropython&logoColor=white)
+![Verilog](https://img.shields.io/badge/Verilog-HDL-blue?style=for-the-badge)
+
+**Hardware & Platforms:**
+![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white)
+![STM32](https://img.shields.io/badge/STM32-03234B?style=for-the-badge&logo=stmicroelectronics&logoColor=white)
+![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
+![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi-A22846?style=for-the-badge&logo=Raspberry%20Pi&logoColor=white)
+
+**EDA, CAD & OS:**
+![KiCad](https://img.shields.io/badge/KiCad-314CB0?style=for-the-badge&logo=kicad&logoColor=white)
+![Fusion 360](https://img.shields.io/badge/Fusion%20360-FF6A00?style=for-the-badge&logo=autodesk&logoColor=white)
+![Linux](https://img.shields.io/badge/Ubuntu%20Linux-FCC624?style=for-the-badge&logo=ubuntu&logoColor=black)
+
+---
+
+### 📊 GitHub Stats
+
+![dev-akhil's GitHub stats](https://github-readme-stats.vercel.app/api?username=akhilskrishna&show_icons=true&theme=tokyonight)
+
