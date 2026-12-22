@@ -5,8 +5,8 @@ I'm a second-year **Electronics & Communication Engineering (ECE)** undergrad pa
 - 🔭 **Currently building:** ESP32-based smart companions, TinyML industrial safety systems & custom PCBs
 - 🛠️ **Founder @ 3D Tronix:** Custom 3D printing, CAD modeling & hardware enclosures
 - 🌱 **Exploring:** FPGA development (Verilog), Embedded Linux & Edge AI
-- 🌐 **Portfolio:** [akhilskrishna.netlify.app](https://akhilskrishna.netlify.app)
-
+- 🌐 **Portfolio:** [akhilskrishna.netlify.app]()https://akhilskrishna-dev.netlify.app/
+https://akhilskrishna-dev.netlify.app/
 ---
 
 ### 🛠️ Tech Stack & Tools
